@@ -21,18 +21,22 @@
 
     <!--CSS-->
     <link rel="stylesheet" href="style.css" />
-    <title>Digital Growth</title>
+    <meta
+      name="description"
+      content="Lyxora, a demo landing page for a digital growth agency."
+    />
+    <title>Lyxora | Digital Growth Agency</title>
   </head>
   <body>
     <nav class="navbar">
       <div class="navbar_container">
         <div class="logo">
-          <img src="assets/images/logo_img.png" alt="logo" />
+          <img src="assets/images/logo_img.webp" alt="logo" />
         </div>
-        <div class="toggle">
+        <button class="toggle" type="button" aria-label="Open menu" aria-expanded="false">
           <i class="bx bx-menu-alt-right"></i>
           <i class="bx bx-x"></i>
-        </div>
+        </button>
         <div class="nav_links">
           <a href="#hero">Home</a>
           <a href="#features">About</a>
@@ -67,10 +71,10 @@
           </div>
 
           <div class="review-avatars">
-            <img src="assets/images/avatar1.png" alt="review image" />
-            <img src="assets/images/avatar2.png" alt="review image" />
-            <img src="assets/images/avatar3.png" alt="review image" />
-            <img src="assets/images/avatar4.png" alt="review image" />
+            <img src="assets/images/avatar1.webp" alt="review image" />
+            <img src="assets/images/avatar2.webp" alt="review image" />
+            <img src="assets/images/avatar3.webp" alt="review image" />
+            <img src="assets/images/avatar4.webp" alt="review image" />
 
             <div class="reviews_stats">
               <p><span>24K+</span></p>
@@ -79,14 +83,14 @@
           </div>
         </div>
         <div class="hero_visuals scroll-scale">
-          <img src="assets/images/hero_img.png" alt="hero image" />
+          <img src="assets/images/hero_img.webp" alt="hero image" />
           <div class="stats_card">
             <h1>1,200+ <i class="bx bx-star"></i></h1>
             <p>Projects Delivered</p>
             <button>All Cases <i class="bx bxs-right-arrow-circle"></i></button>
           </div>
           <div class="performance_card">
-            <img src="assets/images/chart.png" alt="" />
+            <img src="assets/images/chart.webp" alt="" />
           </div>
         </div>
       </div>
@@ -124,8 +128,7 @@
             <i class="bx bx-command"></i>
             <h3>Product Development</h3>
             <p>
-              Data-driven campaigns across SEO, paid ads, and social to drive
-              real growth.
+              Fast, reliable websites and apps, built to grow with your business.
             </p>
             <button>Explore</button>
           </div>
@@ -155,7 +158,7 @@
         </div>
         <div class="our_process_wrapper">
           <div class="left_img scroll-left">
-            <img src="assets/images/howitworks.png" alt="work progress image" />
+            <img loading="lazy" decoding="async" src="assets/images/howitworks.webp" alt="work progress image" />
           </div>
           <div class="our_process scroll-stagger">
             <div class="goals">
@@ -178,7 +181,7 @@
               <h3>Designing & Building</h3>
               <p>
                 With the strategy in hand, our team designs and develops with
-                precision and care. Learnmore
+                precision and care.
               </p>
               <button>Learn more <i class="bx bx-right-arrow-alt"></i></button>
             </div>
@@ -209,7 +212,7 @@
             <div class="profile">
               <h3><i class="bx bxs-microphone-alt"></i>Nova Retail</h3>
               <div class="avatar">
-                <img src="assets/images/avatar1.png" alt="" />
+                <img src="assets/images/avatar1.webp" alt="" />
               </div>
             </div>
             <i class="bx bxs-quote-alt-left"></i>
@@ -226,7 +229,7 @@
             <div class="profile">
               <h3><i class="bx bxs-microphone-alt"></i> Labs</h3>
               <div class="avatar">
-                <img src="assets/images/avatar2.png" alt="" />
+                <img src="assets/images/avatar2.webp" alt="" />
               </div>
             </div>
             <i class="bx bxs-quote-alt-left"></i>
@@ -243,7 +246,7 @@
             <div class="profile">
               <h3><i class="bx bxs-microphone-alt"></i>Fyra Co.</h3>
               <div class="avatar">
-                <img src="assets/images/avatar3.png" alt="" />
+                <img src="assets/images/avatar3.webp" alt="" />
               </div>
             </div>
             <i class="bx bxs-quote-alt-left"></i>
@@ -353,7 +356,7 @@
           </button>
         </div>
         <div class="right_img scroll-scale">
-          <img src="assets/images/cta.png" alt="" />
+          <img loading="lazy" decoding="async" src="assets/images/cta.webp" alt="" />
         </div>
       </div>
     </section>
@@ -362,33 +365,39 @@
         <div class="footer_intro scroll-fade-up">
           <h1>Lyxora — Ready to grow?</h1>
           <p>Get growth tips in your inbox</p>
-          <div class="email_form">
-            <input type="text" placeholder="Email Address" />
+          <form class="email_form">
+            <input
+              type="email"
+              placeholder="Email Address"
+              aria-label="Email address"
+              required
+            />
             <button type="submit">Submit</button>
-          </div>
+          </form>
+          <p class="form_note" role="status"></p>
         </div>
         <div class="cards_container scroll-fade-up">
           <div class="socials">
-            <img src="assets/images/logo_img.png" alt="" />
+            <img src="assets/images/logo_img.webp" alt="" />
             <p>
               We help businesses turn ideas into memorable digital experiences
               through thoughtful strategy, modern design, and technology built
               for growth.
             </p>
             <div class="social_links">
-              <a href=""><i class="bx bxl-facebook-circle"></i></a>
-              <a href=""><i class="bx bxl-whatsapp-square"></i></a>
-              <a href=""><i class="bx bxl-linkedin-square"></i></a>
-              <a href=""><i class="bx bxl-instagram-alt"></i></a>
+              <a href="" aria-label="Facebook"><i class="bx bxl-facebook-circle"></i></a>
+              <a href="" aria-label="WhatsApp"><i class="bx bxl-whatsapp-square"></i></a>
+              <a href="" aria-label="LinkedIn"><i class="bx bxl-linkedin-square"></i></a>
+              <a href="" aria-label="Instagram"><i class="bx bxl-instagram-alt"></i></a>
             </div>
           </div>
           <div class="company">
             <h3>Company</h3>
             <ul>
-              <li><a href="">Home</a></li>
-              <li><a href="">About</a></li>
-              <li><a href="">Pricing</a></li>
-              <li><a href="">Projects</a></li>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#features">About</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#testimonials">Projects</a></li>
             </ul>
           </div>
           <div class="resources">
@@ -418,10 +427,13 @@
           </div>
         </div>
         <div class="copyrights">
-          <p>© 2026 Lyxora. All rights reserved</p>
+          <p>© 2026 Lyxora. All rights reserved. Demo project.</p>
         </div>
       </div>
     </section>
+    <button class="to_top" type="button" aria-label="Back to top">
+      <i class="bx bx-up-arrow-alt"></i>
+    </button>
     <script src="script.js"></script>
   </body>
 </html>
